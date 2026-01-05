@@ -1,0 +1,10 @@
+# Ignore the terraform tool folder
+.terraform/
+
+# Ignore state files (sensitive)
+*.tfstate
+*.tfstate.*
+
+# Ignore sensitive variables
+*.tfvars
+*.tfvars.json
